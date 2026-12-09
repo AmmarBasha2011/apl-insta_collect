@@ -1,20 +1,20 @@
 {
-  "name": "insta_collect",
-  "package": "insta-collect",
-  "version": "1.0.0",
-  "title": "مكتبة insta_collect — مكتبة insta_collect للغة APL للغة APL",
-  "description": "مكتبة insta_collect للغة APL. كلمات عربية للغة APL تلف حزمة insta_collect.",
-  "entry": "insta_collect_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "insta-collect"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "insta_collect"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-insta_collect"
+ "name": "insta_collect",
+ "package": "insta-collect",
+ "version": "1.0.0",
+ "title": "مكتبة insta_collect للغة APL",
+ "description": "مكتبة insta_collect للغة APL. كلمات عربية للغة APL تلف حزمة insta_collect.",
+ "entry": "insta_collect_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "insta-collect"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "insta_collect"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-insta_collect"
 }
